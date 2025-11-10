@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Security - Never commit secrets
+.env
+.env.*
+secrets.*
+*.key
+*.pem
+*.p12
+config/secrets/
+**/api_keys/
+
+# Logs and sensitive data
+*.log
+logs/
+sensitive_data/
+scraped_data/personal/
